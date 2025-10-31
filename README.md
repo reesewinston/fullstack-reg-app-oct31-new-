@@ -151,4 +151,4 @@ heroku logs --tail
 ✅ **Easier database access** via Supabase UI and SDK.
 ✅ **Simpler deployment** – Just set environment variables and deploy!
 
-This version of the **Registration App** is now **much simpler and more scalable** with Supabase.
+This version of the **Registration App** is now **much simpler and more scalable** with Supabase.# fullstack-reg-app-oct31-new-
